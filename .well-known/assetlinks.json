@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.jcqtqt.sawada",
+    "sha256_cert_fingerprints": [
+      "A2:DD:F1:A3:11:7F:25:61:EB:73:2F:C2:41:53:5C:58:48:43:BE:11:B7:75:76:2C:0D:23:7E:E9:81:36:C0:BD"
+    ]
+  }
+}]
